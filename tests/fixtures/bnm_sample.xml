@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValCurs Date="09.12.2026" name="Official exchange rate">
+  <Valute ID="47">
+    <NumCode>978</NumCode>
+    <CharCode>EUR</CharCode>
+    <Nominal>1</Nominal>
+    <Name>Euro</Name>
+    <Value>19.5000</Value>
+  </Valute>
+  <Valute ID="44">
+    <NumCode>840</NumCode>
+    <CharCode>USD</CharCode>
+    <Nominal>1</Nominal>
+    <Name>US Dollar</Name>
+    <Value>18.0000</Value>
+  </Valute>
+  <Valute ID="64">
+    <NumCode>008</NumCode>
+    <CharCode>ALL</CharCode>
+    <Nominal>10</Nominal>
+    <Name>Albanian lek</Name>
+    <Value>2.2455</Value>
+  </Valute>
+  <Valute ID="35">
+    <NumCode>392</NumCode>
+    <CharCode>JPY</CharCode>
+    <Nominal>100</Nominal>
+    <Name>Japanese Yen</Name>
+    <Value>11.8500</Value>
+  </Valute>
+  <Valute ID="40">
+    <NumCode>946</NumCode>
+    <CharCode>RON</CharCode>
+    <Nominal>1</Nominal>
+    <Name>Romanian Leu</Name>
+    <Value>3.9200</Value>
+  </Valute>
+</ValCurs>
