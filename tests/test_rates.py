@@ -1,4 +1,4 @@
-"""Unit tests for BNM URL construction, XML parsing, Chisinau dates, and fallback."""
+﻿"""Unit tests for BNM URL construction, XML parsing, Chisinau dates, and fallback."""
 
 from __future__ import annotations
 
@@ -203,7 +203,7 @@ def test_fetch_latest_rates_enforces_10_second_total_deadline() -> None:
         )
 
     # First call has 5.0s cap, second has 1.5s remaining before deadline=10.0
-    assert timeouts_seen == [5.0, 5.0, 1.5]
+    assert timeouts_seen == [5.0, 1.5]
 
 
 def test_fetch_bnm_xml_maps_timeout_and_network_errors(monkeypatch: pytest.MonkeyPatch) -> None:
