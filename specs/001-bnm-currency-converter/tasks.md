@@ -50,10 +50,10 @@ without a network connection or Tk window.
 
 Write tests before their implementations and verify the new tests fail for the missing behavior.
 
-- [ ] T006 [P] [US1] Add representative BNM XML fixture and parser tests for effective date, currency fields, nominal values, MDL reference rate, and malformed input in `tests/fixtures/bnm_sample.xml` and `tests/test_rates.py`.
-- [ ] T007 [P] [US1] Test forward/reverse MDL-based conversion, nominal handling, same-currency identity, and `ROUND_HALF_UP` boundaries in `tests/test_conversion.py`.
-- [ ] T008 [P] [US1] Test positive finite amounts, empty/whitespace/text/zero/negative/non-finite amounts, and selected currency-code validation in `tests/test_validation.py`.
-- [ ] T009 [P] [US1] Test successful online conversion orchestration and returned rate provenance with mocked rate data in `tests/test_service.py`.
+- [x] T006 [P] [US1] Add representative BNM XML fixture and parser tests for effective date, currency fields, nominal values, MDL reference rate, and malformed input in `tests/fixtures/bnm_sample.xml` and `tests/test_rates.py`.
+- [x] T007 [P] [US1] Test forward/reverse MDL-based conversion, nominal handling, same-currency identity, and `ROUND_HALF_UP` boundaries in `tests/test_conversion.py`.
+- [x] T008 [P] [US1] Test positive finite amounts, empty/whitespace/text/zero/negative/non-finite amounts, and selected currency-code validation in `tests/test_validation.py`.
+- [x] T009 [P] [US1] Test successful online conversion orchestration and returned rate provenance with mocked rate data in `tests/test_service.py`.
 
 ### Implementation for User Story 1
 
@@ -82,9 +82,9 @@ verify a clear cached-rate offer or unavailable-rates message.
 
 Write tests before their implementations and verify the new tests fail for the missing behavior.
 
-- [ ] T016 [P] [US2] Test Chisinau "today" selection, empty-response backtracking one day at a time through seven previous days, 5-second per-request timeout, and the 10-second total deadline in `tests/test_rates.py`.
-- [ ] T017 [P] [US2] Test service outcomes for timeout, transport failure, invalid feed, exhausted deadline, cached-rate offer, and no-cache messaging that identifies BNM as the source and says no usable rate or effective date is available in `tests/test_service.py`.
-- [ ] T018 [P] [US2] Test JSON cache save/load and confirm empty or failed rate data never replaces the last successful record in `tests/test_cache.py`.
+- [x] T016 [P] [US2] Test Chisinau "today" selection, empty-response backtracking one day at a time through seven previous days, 5-second per-request timeout, and the 10-second total deadline in `tests/test_rates.py`.
+- [x] T017 [P] [US2] Test service outcomes for timeout, transport failure, invalid feed, exhausted deadline, cached-rate offer, and no-cache messaging that identifies BNM as the source and says no usable rate or effective date is available in `tests/test_service.py`.
+- [x] T018 [P] [US2] Test JSON cache save/load and confirm empty or failed rate data never replaces the last successful record in `tests/test_cache.py`.
 
 ### Implementation for User Story 2
 
@@ -108,7 +108,7 @@ effective date, and BNM source are offered as cached.
 
 ### Tests for User Story 3
 
-- [ ] T023 [US3] Test persistence across fresh cache/service instances and offline fallback using a temporary `rates_cache.json` in `tests/test_cache.py` and `tests/test_service.py`.
+- [x] T023 [US3] Test persistence across fresh cache/service instances and offline fallback using a temporary `rates_cache.json` in `tests/test_cache.py` and `tests/test_service.py`.
 
 ### Implementation for User Story 3
 
