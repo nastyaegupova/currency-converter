@@ -19,9 +19,9 @@ merge order is `specs`, then `implementation`, then `tests`.
 **Purpose**: Create the application skeleton, dependency files, usage documentation, and cache
 ignore rules.
 
-- [ ] T001 [P] Create the top-level launcher in `app.py` and package initializer in `currency_converter/__init__.py`.
-- [ ] T002 [P] Add conditional Windows `tzdata` runtime dependency in `requirements.txt` and include `-r requirements.txt` plus `pytest` in `requirements-dev.txt`.
-- [ ] T003 [P] Document installation, GUI launch, `python -m pytest`, and the BNM source in `README.md`; ignore `rates_cache.json`, bytecode, and pytest artifacts in `.gitignore`.
+- [x] T001 [P] Create the top-level launcher in `app.py` and package initializer in `currency_converter/__init__.py`.
+- [x] T002 [P] Add conditional Windows `tzdata` runtime dependency in `requirements.txt` and include `-r requirements.txt` plus `pytest` in `requirements-dev.txt`.
+- [x] T003 [P] Document installation, GUI launch, `python -m pytest`, and the BNM source in `README.md`; ignore `rates_cache.json`, bytecode, and pytest artifacts in `.gitignore`.
 
 ---
 
@@ -29,8 +29,8 @@ ignore rules.
 
 **Purpose**: Define shared domain types before implementing user stories.
 
-- [ ] T004 Define `CurrencyRate` and `RateSet` in `currency_converter/models.py` with fields and constraints cited from `data-model.md`: `CurrencyRate.code`, `CurrencyRate.name`, `CurrencyRate.numeric_code`, `CurrencyRate.nominal`, `CurrencyRate.value_mdl`, `CurrencyRate.unit_value_mdl`, `RateSet.requested_date`, `RateSet.lookup_date`, `RateSet.effective_date`, `RateSet.source`, `RateSet.source_url`, `RateSet.rates`, and `RateSet.origin`.
-- [ ] T005 Define `ConversionRequest` and `ConversionResult` in `currency_converter/models.py` with fields and constraints cited from `data-model.md`: `ConversionRequest.amount`, `ConversionRequest.source_code`, `ConversionRequest.target_code`, `ConversionResult.input_amount`, `ConversionResult.source_code`, `ConversionResult.target_code`, `ConversionResult.amount`, `ConversionResult.effective_date`, `ConversionResult.source`, and `ConversionResult.origin`.
+- [x] T004 Define `CurrencyRate` and `RateSet` in `currency_converter/models.py` with fields and constraints cited from `data-model.md`: `CurrencyRate.code`, `CurrencyRate.name`, `CurrencyRate.numeric_code`, `CurrencyRate.nominal`, `CurrencyRate.value_mdl`, `CurrencyRate.unit_value_mdl`, `RateSet.requested_date`, `RateSet.lookup_date`, `RateSet.effective_date`, `RateSet.source`, `RateSet.source_url`, `RateSet.rates`, and `RateSet.origin`.
+- [x] T005 Define `ConversionRequest` and `ConversionResult` in `currency_converter/models.py` with fields and constraints cited from `data-model.md`: `ConversionRequest.amount`, `ConversionRequest.source_code`, `ConversionRequest.target_code`, `ConversionResult.input_amount`, `ConversionResult.source_code`, `ConversionResult.target_code`, `ConversionResult.amount`, `ConversionResult.effective_date`, `ConversionResult.source`, and `ConversionResult.origin`.
 
 **Checkpoint**: Shared types are ready; user-story work can begin.
 
@@ -57,12 +57,12 @@ Write tests before their implementations and verify the new tests fail for the m
 
 ### Implementation for User Story 1
 
-- [ ] T010 [P] [US1] Implement BNM URL construction, one-date HTTP fetching, XML parsing, Decimal rate values, synthetic MDL, and per-request 5-second timeout in `currency_converter/rates.py`; validate `CurrencyRate.code`, `CurrencyRate.name`, `CurrencyRate.numeric_code`, `CurrencyRate.nominal`, `CurrencyRate.value_mdl`, `CurrencyRate.unit_value_mdl`, `RateSet.requested_date`, `RateSet.lookup_date`, `RateSet.effective_date`, `RateSet.source`, `RateSet.source_url`, `RateSet.rates`, and `RateSet.origin` according to `data-model.md`.
-- [ ] T011 [P] [US1] Implement amount and currency-selection validation in `currency_converter/validation.py`, enforcing `ConversionRequest.amount`, `ConversionRequest.source_code`, and `ConversionRequest.target_code` from `data-model.md`.
-- [ ] T012 [P] [US1] Implement nominal-aware conversion through MDL, same-currency identity, and final-only `ROUND_HALF_UP` rounding in `currency_converter/conversion.py`; produce `ConversionResult.input_amount`, `ConversionResult.source_code`, `ConversionResult.target_code`, `ConversionResult.amount`, `ConversionResult.effective_date`, `ConversionResult.source`, and `ConversionResult.origin` as defined in `data-model.md`.
-- [ ] T013 [US1] Implement non-UI online conversion orchestration in `currency_converter/service.py`, calling rates, validation, and conversion functions without importing Tkinter.
-- [ ] T014 [US1] Build the conversion form, required-field button state, validation feedback, and result/date/source rendering in `currency_converter/gui.py` according to `contracts/user-interface.md`.
-- [ ] T015 [US1] Wire `app.py` to start the Tkinter UI and run blocking service work off the UI event loop, delivering outcomes back to widgets through the Tk event loop.
+- [x] T010 [P] [US1] Implement BNM URL construction, one-date HTTP fetching, XML parsing, Decimal rate values, synthetic MDL, and per-request 5-second timeout in `currency_converter/rates.py`; validate `CurrencyRate.code`, `CurrencyRate.name`, `CurrencyRate.numeric_code`, `CurrencyRate.nominal`, `CurrencyRate.value_mdl`, `CurrencyRate.unit_value_mdl`, `RateSet.requested_date`, `RateSet.lookup_date`, `RateSet.effective_date`, `RateSet.source`, `RateSet.source_url`, `RateSet.rates`, and `RateSet.origin` according to `data-model.md`.
+- [x] T011 [P] [US1] Implement amount and currency-selection validation in `currency_converter/validation.py`, enforcing `ConversionRequest.amount`, `ConversionRequest.source_code`, and `ConversionRequest.target_code` from `data-model.md`.
+- [x] T012 [P] [US1] Implement nominal-aware conversion through MDL, same-currency identity, and final-only `ROUND_HALF_UP` rounding in `currency_converter/conversion.py`; produce `ConversionResult.input_amount`, `ConversionResult.source_code`, `ConversionResult.target_code`, `ConversionResult.amount`, `ConversionResult.effective_date`, `ConversionResult.source`, and `ConversionResult.origin` as defined in `data-model.md`.
+- [x] T013 [US1] Implement non-UI online conversion orchestration in `currency_converter/service.py`, calling rates, validation, and conversion functions without importing Tkinter.
+- [x] T014 [US1] Build the conversion form, required-field button state, validation feedback, and result/date/source rendering in `currency_converter/gui.py` according to `contracts/user-interface.md`.
+- [x] T015 [US1] Wire `app.py` to start the Tkinter UI and run blocking service work off the UI event loop, delivering outcomes back to widgets through the Tk event loop.
 
 **Checkpoint**: Users can perform and reverse an online conversion without the UI freezing.
 
@@ -88,10 +88,10 @@ Write tests before their implementations and verify the new tests fail for the m
 
 ### Implementation for User Story 2
 
-- [ ] T019 [P] [US2] Implement Chisinau-date selection and empty-response fallback through at most seven preceding calendar dates with a monotonic 10-second total deadline in `currency_converter/rates.py`; stop and report malformed or invalid feed data rather than treating it as empty, per `contracts/bnm-feed.md`.
-- [ ] T020 [P] [US2] Implement JSON serialization and loading for the last successful non-empty rate set in `currency_converter/cache.py`, preserving `RateSet.requested_date`, `RateSet.lookup_date`, `RateSet.effective_date`, `RateSet.source`, `RateSet.source_url`, `RateSet.rates`, `CurrencyRate.code`, `CurrencyRate.name`, `CurrencyRate.numeric_code`, `CurrencyRate.nominal`, and `CurrencyRate.value_mdl` as defined in `data-model.md`; set the loaded `RateSet.origin` to `cache` and do not overwrite valid data on empty or failed fetches.
-- [ ] T021 [US2] Extend `currency_converter/service.py` to coordinate fallback, cache access, explicit cached-rate choice, and unavailable outcomes without GUI dependencies.
-- [ ] T022 [US2] Render timeout/network/invalid-feed/deadline messages and the user's cached-rate choice in `currency_converter/gui.py`; when neither live nor cached rates can be used, identify BNM as the source and state that no usable rate or effective date is available, per `contracts/user-interface.md`.
+- [x] T019 [P] [US2] Implement Chisinau-date selection and empty-response fallback through at most seven preceding calendar dates with a monotonic 10-second total deadline in `currency_converter/rates.py`; stop and report malformed or invalid feed data rather than treating it as empty, per `contracts/bnm-feed.md`.
+- [x] T020 [P] [US2] Implement JSON serialization and loading for the last successful non-empty rate set in `currency_converter/cache.py`, preserving `RateSet.requested_date`, `RateSet.lookup_date`, `RateSet.effective_date`, `RateSet.source`, `RateSet.source_url`, `RateSet.rates`, `CurrencyRate.code`, `CurrencyRate.name`, `CurrencyRate.numeric_code`, `CurrencyRate.nominal`, and `CurrencyRate.value_mdl` as defined in `data-model.md`; set the loaded `RateSet.origin` to `cache` and do not overwrite valid data on empty or failed fetches.
+- [x] T021 [US2] Extend `currency_converter/service.py` to coordinate fallback, cache access, explicit cached-rate choice, and unavailable outcomes without GUI dependencies.
+- [x] T022 [US2] Render timeout/network/invalid-feed/deadline messages and the user's cached-rate choice in `currency_converter/gui.py`; when neither live nor cached rates can be used, identify BNM as the source and state that no usable rate or effective date is available, per `contracts/user-interface.md`.
 
 **Checkpoint**: Empty responses and network failures lead to clear, non-crashing fallback behavior.
 
@@ -112,8 +112,8 @@ effective date, and BNM source are offered as cached.
 
 ### Implementation for User Story 3
 
-- [ ] T024 [US3] Configure `app.py` and `currency_converter/service.py` to use `rates_cache.json` beside `app.py` so a newly started application can offer the saved rate set after a live request fails.
-- [ ] T025 [US3] Document restart/offline fallback steps, expected cached-rate date/source labels, and recovery behavior in `README.md`.
+- [x] T024 [US3] Configure `app.py` and `currency_converter/service.py` to use `rates_cache.json` beside `app.py` so a newly started application can offer the saved rate set after a live request fails.
+- [x] T025 [US3] Document restart/offline fallback steps, expected cached-rate date/source labels, and recovery behavior in `README.md`.
 
 **Checkpoint**: A successful response remains available and clearly identified after restart.
 
